@@ -1,1 +1,5 @@
 Welcome to the think-alarm-bot wiki!
+
+* [[스터디 정보]]
+* [[스터디 일정]]
+* [[공유 자료]]
